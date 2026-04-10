@@ -57,3 +57,9 @@ cd HonestOracle
 pip install instructor pydantic transformers torch openai streamlit
 python -m streamlit run app.py      ### makes the app run
 
+
+### 4. DeBERTa part
+
+https://huggingface.co/cross-encoder/nli-deberta-v3-small 
+
+
